@@ -59,7 +59,9 @@
 					<a href="../../index.html" class="btn-back-home"
 						>← Back to Marketplace Home</a
 					>
-					<a href="../../home/view/login.html" class="btn-warn">Sign In</a>
+					<a href="../../home/view/login.html" class="btn-warn"
+						>Sign In</a
+					>
 				</div>
 			</div>
 		</header>
@@ -74,7 +76,10 @@
 				</p>
 				<br />
 
-				<form id="moderatorRegisterForm">
+				<form
+					id="moderatorRegisterForm"
+					action="../controller/moderators.php"
+					method="post">
 					<div class="filter-group">
 						<label for="regModName" class="filter-label"
 							>Full Name / Moderator Handle</label
@@ -82,8 +87,12 @@
 						<input
 							type="text"
 							id="regModName"
+							name="full_name"
 							class="filter-select"
-							placeholder="e.g. Jordan Lee (Student Proctor)" />
+							placeholder="e.g. Jordan Lee (Student Proctor)"
+							required
+							minlength="2"
+							maxlength="100" />
 					</div>
 					<br />
 
@@ -92,10 +101,12 @@
 							>University Email Address (.edu)</label
 						>
 						<input
-							type="text"
+							type="email"
 							id="regModEmail"
+							name="email"
 							class="filter-select"
-							placeholder="e.g. j.lee@campus.edu" />
+							placeholder="e.g. j.lee@campus.edu"
+							required />
 					</div>
 					<br />
 
@@ -106,8 +117,11 @@
 						<input
 							type="password"
 							id="regModPassword"
+							name="password"
 							class="filter-select"
-							placeholder="••••••••••••" />
+							placeholder="••••••••••••"
+							required
+							minlength="8" />
 					</div>
 					<br />
 
@@ -115,7 +129,11 @@
 						<label for="regModJurisdiction" class="filter-label"
 							>Campus Oversight Division</label
 						>
-						<select id="regModJurisdiction" class="filter-select">
+						<select
+							id="regModJurisdiction"
+							name="oversight_division"
+							class="filter-select"
+							required>
 							<option value="Electronics & Tech Hardware">
 								Electronics &amp; Tech Hardware
 							</option>
@@ -137,11 +155,12 @@
 							>Moderator Authorization Passcode</label
 						>
 						<input
-							type="text"
+							type="password"
 							id="regModSecurityCode"
+							name="authorization_code"
 							class="filter-select"
-							placeholder="Default: MOD-SAFETY-99"
-							value="MOD-SAFETY-99" />
+							placeholder="Enter moderator authorization code"
+							required />
 					</div>
 					<br />
 

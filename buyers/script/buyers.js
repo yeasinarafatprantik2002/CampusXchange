@@ -608,42 +608,6 @@ function openChatForListing(listingId) {
   window.location.href = `messages.html?threadId=${thread.id}`;
 }
 
-// 4. Controller: Buyer Registration (register.html)
-function initBuyerRegistration() {
-  const form = document.getElementById("buyerRegisterForm");
-  if (!form) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = document.getElementById("regBuyerName").value.trim();
-    const email = document.getElementById("regBuyerEmail").value.trim();
-
-    let users = [];
-    try {
-      users = JSON.parse(localStorage.getItem("ag_users")) || [];
-    } catch (err) {}
-
-    const newUser = {
-      id: `USR-${Math.floor(100 + Math.random() * 900)}`,
-      name: name,
-      email: email,
-      role: "buyer",
-      status: "active",
-      violations: 0,
-      joined: new Date().toISOString().split("T")[0]
-    };
-
-    users.push(newUser);
-    localStorage.setItem("ag_users", JSON.stringify(users));
-    localStorage.setItem("ag_currentUser", JSON.stringify(newUser));
-
-    showToast(`Welcome ${name}! Student Buyer registered. Opening Search Portal...`, "success");
-    setTimeout(() => {
-      window.location.href = "search.html";
-    }, 1000);
-  });
-}
-
 function openReportModal(listingId) {
   let reports = [];
   try {
@@ -719,5 +683,4 @@ document.addEventListener("DOMContentLoaded", () => {
   initSearchView();
   initPurchasesView();
   initMessagesView();
-  initBuyerRegistration();
 });

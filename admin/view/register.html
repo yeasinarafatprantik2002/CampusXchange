@@ -60,7 +60,9 @@
 					<a href="../../index.html" class="btn-back-home"
 						>← Back to Marketplace Home</a
 					>
-					<a href="../../home/view/login.html" class="btn-action-suspend"
+					<a
+						href="../../home/view/login.html"
+						class="btn-action-suspend"
 						>Sign In</a
 					>
 				</div>
@@ -76,7 +78,10 @@
 				</p>
 				<br />
 
-				<form id="adminRegisterForm">
+				<form
+					id="adminRegisterForm"
+					action="../controller/admin.php"
+					method="post">
 					<div class="filter-group">
 						<label for="regAdminName" class="kpi-title"
 							>Administrator Name &amp; Title</label
@@ -84,8 +89,12 @@
 						<input
 							type="text"
 							id="regAdminName"
+							name="full_name"
 							class="search-input"
-							placeholder="e.g. Sarah Jenkins (Campus Operations Director)" />
+							placeholder="e.g. Sarah Jenkins (Campus Operations Director)"
+							required
+							minlength="2"
+							maxlength="100" />
 					</div>
 					<br />
 
@@ -94,10 +103,12 @@
 							>Institutional Admin Email (.edu)</label
 						>
 						<input
-							type="text"
+							type="email"
 							id="regAdminEmail"
+							name="email"
 							class="search-input"
-							placeholder="e.g. admin.jenkins@campus.edu" />
+							placeholder="e.g. admin.jenkins@campus.edu"
+							required />
 					</div>
 					<br />
 
@@ -108,8 +119,11 @@
 						<input
 							type="password"
 							id="regAdminPassword"
+							name="password"
 							class="search-input"
-							placeholder="••••••••••••" />
+							placeholder="••••••••••••"
+							required
+							minlength="8" />
 					</div>
 					<br />
 
@@ -118,11 +132,12 @@
 							>Administrative Security Key</label
 						>
 						<input
-							type="text"
+							type="password"
 							id="regAdminPasskey"
+							name="registration_key"
 							class="search-input"
-							placeholder="Default: CAMPUS-ROOT-2026"
-							value="CAMPUS-ROOT-2026" />
+							placeholder="Enter administrator registration key"
+							required />
 					</div>
 					<br />
 

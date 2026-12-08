@@ -382,83 +382,8 @@ function initUserManagementView() {
   renderUsers();
 }
 
-// 3. Controller: Administrator Registration (admin/view/register.html)
-function initAdminRegistration() {
-  const form = document.getElementById("adminRegisterForm");
-  if (!form) return;
-  const nameInput = document.getElementById("regAdminName");
-  const emailInput = document.getElementById("regAdminEmail");
-  const passwordInput = document.getElementById("regAdminPassword");
-  const passkeyInput = document.getElementById("regAdminPasskey");
-
-  [nameInput, emailInput, passwordInput, passkeyInput].forEach(input => {
-    if (input) {
-      input.addEventListener("input", () => {
-        input.style.border = "";
-        input.style.backgroundColor = "";
-      });
-    }
-  });
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = nameInput.value.trim();
-    const email = emailInput.value.trim();
-    const password = passwordInput.value;
-    const passkey = passkeyInput.value.trim();
-    let valid = true;
-
-    [nameInput, emailInput, passwordInput, passkeyInput].forEach(input => {
-      input.style.border = "";
-      input.style.backgroundColor = "";
-    });
-
-    if (name.length < 2 || name.length > 100) {
-      nameInput.style.border = "2px solid red";
-      valid = false;
-    }
-    if (email.indexOf("@") === -1 || email.indexOf(" ") !== -1 || email.toLowerCase().indexOf(".edu") === -1) {
-      emailInput.style.border = "2px solid red";
-      valid = false;
-    }
-    if (password.length < 8 || !/[A-Z]/.test(password) || !/[a-z]/.test(password) || !/[0-9]/.test(password)) {
-      passwordInput.style.border = "2px solid red";
-      valid = false;
-    }
-    if (passkey !== "CAMPUS-ROOT-2026") {
-      passkeyInput.style.border = "2px solid red";
-      valid = false;
-    }
-    if (!valid) {
-      alert("Please correct the highlighted administrator information.");
-      return;
-    }
-
-    const users = getUsers();
-    const newAdmin = {
-      id: `USR-${Math.floor(100 + Math.random() * 900)}`,
-      name: name,
-      email: email,
-      role: "admin",
-      status: "active",
-      violations: 0,
-      joined: new Date().toISOString().split("T")[0]
-    };
-
-    users.push(newAdmin);
-    saveUsers(users);
-    localStorage.setItem("ag_currentUser", JSON.stringify(newAdmin));
-
-    showToast(`Administrator account created for ${name}! Opening Admin Portal...`, "success");
-    setTimeout(() => {
-      window.location.href = "user-management.html";
-    }, 1000);
-  });
-}
-
 document.addEventListener("DOMContentLoaded", () => {
   initAdminStorage();
   initOperationsGovernanceView();
   initUserManagementView();
-  initAdminRegistration();
 });
