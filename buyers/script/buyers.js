@@ -1,4 +1,3 @@
-alert("JavaScript is running!");
 const SEED_LISTINGS = [
   {
     id: "LIST-101",
@@ -677,10 +676,100 @@ function updateCartBadge() {
   });
 }
 
+function initBuyerRegistrationValidation() {
+  const form = document.getElementById("buyerRegisterForm");
+  if (!form) return;
+
+  const nameInput = document.getElementById("regBuyerName");
+  const emailInput = document.getElementById("regBuyerEmail");
+  const passwordInput = document.getElementById("regBuyerPassword");
+  const studentIdInput = document.getElementById("regBuyerCampusId");
+  const pickupInput = document.getElementById("regBuyerQuadrant");
+  const validPickupLocations = [
+    "Main Campus Center",
+    "North Residence Hall",
+    "Science & Engineering Library",
+    "Off-Campus Student Housing"
+  ];
+
+  function validateName() {
+    const name = nameInput.value.trim();
+    nameInput.setCustomValidity(
+      name.length < 2 || name.length > 100
+        ? "Name must be between 2 and 100 characters."
+        : ""
+    );
+  }
+
+  function validateEmail() {
+    const email = emailInput.value.trim();
+    const domain = email.slice(email.lastIndexOf("@") + 1);
+    emailInput.setCustomValidity(
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+      !domain.toLowerCase().endsWith(".edu")
+        ? "Enter a valid campus email address ending in .edu."
+        : ""
+    );
+  }
+
+  function validatePassword() {
+    const password = passwordInput.value;
+    passwordInput.setCustomValidity(
+      password.length < 8 ||
+      !/[A-Z]/.test(password) ||
+      !/[a-z]/.test(password) ||
+      !/[0-9]/.test(password)
+        ? "Use at least 8 characters with an uppercase letter, a lowercase letter, and a number."
+        : ""
+    );
+  }
+
+  function validateStudentId() {
+    const studentId = studentIdInput.value.trim();
+    studentIdInput.setCustomValidity(
+      studentId.length < 2 || studentId.length > 40
+        ? "Student ID must be between 2 and 40 characters."
+        : ""
+    );
+  }
+
+  function validatePickupLocation() {
+    pickupInput.setCustomValidity(
+      validPickupLocations.includes(pickupInput.value)
+        ? ""
+        : "Select a valid campus pickup location."
+    );
+  }
+
+  const validateForm = () => {
+    validateName();
+    validateEmail();
+    validatePassword();
+    validateStudentId();
+    validatePickupLocation();
+  };
+
+  [nameInput, emailInput, passwordInput, studentIdInput, pickupInput].forEach((field) => {
+    field.addEventListener("input", validateForm);
+    field.addEventListener("change", validateForm);
+  });
+
+  form.addEventListener("submit", (event) => {
+    validateForm();
+    if (!form.checkValidity()) {
+      event.preventDefault();
+      form.reportValidity();
+    }
+  });
+
+  validateForm();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initDatabase();
   updateCartBadge();
   initSearchView();
   initPurchasesView();
   initMessagesView();
+  initBuyerRegistrationValidation();
 });

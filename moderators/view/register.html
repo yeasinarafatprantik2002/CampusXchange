@@ -79,7 +79,8 @@
 				<form
 					id="moderatorRegisterForm"
 					action="../controller/moderators.php"
-					method="post">
+					method="post"
+					novalidate>
 					<div class="filter-group">
 						<label for="regModName" class="filter-label"
 							>Full Name / Moderator Handle</label
@@ -89,10 +90,7 @@
 							id="regModName"
 							name="full_name"
 							class="filter-select"
-							placeholder="e.g. Jordan Lee (Student Proctor)"
-							required
-							minlength="2"
-							maxlength="100" />
+							placeholder="e.g. Jordan Lee (Student Proctor)" />
 					</div>
 					<br />
 
@@ -105,8 +103,7 @@
 							id="regModEmail"
 							name="email"
 							class="filter-select"
-							placeholder="e.g. j.lee@campus.edu"
-							required />
+							placeholder="e.g. j.lee@campus.edu" />
 					</div>
 					<br />
 
@@ -119,9 +116,7 @@
 							id="regModPassword"
 							name="password"
 							class="filter-select"
-							placeholder="••••••••••••"
-							required
-							minlength="8" />
+							placeholder="••••••••••••" />
 					</div>
 					<br />
 
@@ -132,8 +127,7 @@
 						<select
 							id="regModJurisdiction"
 							name="oversight_division"
-							class="filter-select"
-							required>
+							class="filter-select">
 							<option value="Electronics & Tech Hardware">
 								Electronics &amp; Tech Hardware
 							</option>
@@ -159,8 +153,7 @@
 							id="regModSecurityCode"
 							name="authorization_code"
 							class="filter-select"
-							placeholder="Enter moderator authorization code"
-							required />
+							placeholder="Enter moderator authorization code" />
 					</div>
 					<br />
 

@@ -83,7 +83,7 @@
 				</p>
 				<br />
 
-				<form id="buyerRegisterForm" action="../controller/buyers.php" method="post">
+				<form id="buyerRegisterForm" action="../controller/buyers.php" method="post" novalidate>
 					<div class="filter-group">
 						<label for="regBuyerName" class="filter-label"
 							>Full Name</label
@@ -93,10 +93,7 @@
 							id="regBuyerName"
 							name="full_name"
 							class="input-control"
-							placeholder="e.g. Emma Watson"
-							required
-							minlength="2"
-							maxlength="100" />
+							placeholder="e.g. Emma Watson" />
 					</div>
 					<br />
 
@@ -109,8 +106,7 @@
 							id="regBuyerEmail"
 							name="email"
 							class="input-control"
-							placeholder="e.g. emma.watson@campus.edu"
-							required />
+							placeholder="e.g. emma.watson@campus.edu" />
 					</div>
 					<br />
 
@@ -123,9 +119,7 @@
 							id="regBuyerPassword"
 							name="password"
 							class="input-control"
-							placeholder="••••••••••••"
-							required
-							minlength="8" />
+							placeholder="••••••••••••" />
 					</div>
 					<br />
 
@@ -139,10 +133,7 @@
 								id="regBuyerCampusId"
 								name="student_id"
 								class="input-control"
-								placeholder="e.g. STU-2026-441"
-								required
-								minlength="2"
-								maxlength="40" />
+								placeholder="e.g. STU-2026-441" />
 						</div>
 
 						<div class="filter-group">
@@ -152,7 +143,6 @@
 							<select
 								id="regBuyerQuadrant"
 								name="pickup_location"
-								required
 								class="select-control">
 								<option value="Main Campus Center">
 									Main Campus Center

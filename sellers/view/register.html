@@ -78,7 +78,8 @@
 				<form
 					id="sellerRegisterForm"
 					action="../controller/seller.php"
-					method="post">
+					method="post"
+					novalidate>
 					<div class="form-group">
 						<label for="regSellerName" class="form-label"
 							>Full Name / Store Name</label
@@ -88,10 +89,7 @@
 							id="regSellerName"
 							name="full_name"
 							class="form-input"
-							placeholder="e.g. Alex Morgan / CS Textbook Depot"
-							required
-							minlength="2"
-							maxlength="100" />
+							placeholder="e.g. Alex Morgan / CS Textbook Depot" />
 					</div>
 
 					<div class="form-group">
@@ -103,8 +101,7 @@
 							id="regSellerEmail"
 							name="email"
 							class="form-input"
-							placeholder="e.g. alex.morgan@campus.edu"
-							required />
+							placeholder="e.g. alex.morgan@campus.edu" />
 					</div>
 
 					<div class="form-group">
@@ -116,9 +113,7 @@
 							id="regSellerPassword"
 							name="password"
 							class="form-input"
-							placeholder="••••••••••••"
-							required
-							minlength="8" />
+							placeholder="••••••••••••" />
 					</div>
 
 					<div class="form-group-row">
@@ -131,10 +126,7 @@
 								id="regDormLocation"
 								name="pickup_location"
 								class="form-input"
-								placeholder="e.g. North Quad Hall / Student Union"
-								required
-								minlength="2"
-								maxlength="120" />
+								placeholder="e.g. North Quad Hall / Student Union" />
 						</div>
 
 						<div class="form-group">
@@ -144,8 +136,7 @@
 							<select
 								id="regSellerCategory"
 								name="item_category"
-								class="form-select"
-								required>
+								class="form-select">
 								<option value="Electronics & Laptops">
 									Electronics &amp; Laptops
 								</option>
