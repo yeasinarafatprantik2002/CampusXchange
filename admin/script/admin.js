@@ -121,6 +121,84 @@ function showToast(message, type = "info") {
   }, 3500);
 }
 
+function initAdminRegistrationValidation() {
+  const form = document.getElementById("adminRegisterForm");
+  if (!form) return;
+
+  const emailInput = document.getElementById("regAdminEmail");
+  const passwordInput = document.getElementById("regAdminPassword");
+  const nameInput = document.getElementById("regAdminName");
+  const passkeyInput = document.getElementById("regAdminPasskey");
+
+  function validateName() {
+    const name = nameInput.value.trim();
+    let message = "";
+    if (name === "") {
+      message = "Administrator name is required.";
+    } else if (name.length < 2 || name.length > 100) {
+      message = "Name must be between 2 and 100 characters.";
+    }
+    nameInput.setCustomValidity(message);
+  }
+
+  function validateEmail() {
+    const email = emailInput.value.trim();
+    const domain = email.slice(email.lastIndexOf("@") + 1);
+    let message = "";
+    if (email === "") {
+      message = "Institutional email is required.";
+    } else if (
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+      !domain.toLowerCase().endsWith(".edu")
+    ) {
+      message = "Enter a valid campus email address ending in .edu.";
+    }
+    emailInput.setCustomValidity(message);
+  }
+
+  function validatePassword() {
+    const password = passwordInput.value;
+    let message = "";
+    if (password === "") {
+      message = "Password is required.";
+    } else if (
+      password.length < 8 ||
+      !/[A-Z]/.test(password) ||
+      !/[a-z]/.test(password) ||
+      !/[0-9]/.test(password)
+    ) {
+      message = "Use at least 8 characters with an uppercase letter, a lowercase letter, and a number.";
+    }
+    passwordInput.setCustomValidity(message);
+  }
+
+  function validatePasskey() {
+    passkeyInput.setCustomValidity(
+      passkeyInput.value.trim() === "" ? "Administrative security key is required." : ""
+    );
+  }
+
+  nameInput.addEventListener("input", validateName);
+  emailInput.addEventListener("input", validateEmail);
+  passwordInput.addEventListener("input", validatePassword);
+  passkeyInput.addEventListener("input", validatePasskey);
+  form.addEventListener("submit", (event) => {
+    validateName();
+    validateEmail();
+    validatePassword();
+    validatePasskey();
+
+    if (!form.checkValidity()) {
+      event.preventDefault();
+      form.reportValidity();
+    }
+  });
+  validateName();
+  validateEmail();
+  validatePassword();
+  validatePasskey();
+}
+
 // 1. Controller: Operations Telemetry & Platform Modification
 function initOperationsGovernanceView() {
   const metricTotalUsers = document.getElementById("metricTotalUsers");
@@ -384,6 +462,7 @@ function initUserManagementView() {
 
 document.addEventListener("DOMContentLoaded", () => {
   initAdminStorage();
+  initAdminRegistrationValidation();
   initOperationsGovernanceView();
   initUserManagementView();
 });

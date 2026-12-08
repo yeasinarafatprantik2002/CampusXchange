@@ -81,7 +81,8 @@
 				<form
 					id="adminRegisterForm"
 					action="../controller/admin.php"
-					method="post">
+					method="post"
+					novalidate>
 					<div class="filter-group">
 						<label for="regAdminName" class="kpi-title"
 							>Administrator Name &amp; Title</label
@@ -91,10 +92,7 @@
 							id="regAdminName"
 							name="full_name"
 							class="search-input"
-							placeholder="e.g. Sarah Jenkins (Campus Operations Director)"
-							required
-							minlength="2"
-							maxlength="100" />
+							placeholder="e.g. Sarah Jenkins (Campus Operations Director)" />
 					</div>
 					<br />
 
@@ -107,8 +105,7 @@
 							id="regAdminEmail"
 							name="email"
 							class="search-input"
-							placeholder="e.g. admin.jenkins@campus.edu"
-							required />
+							placeholder="e.g. admin.jenkins@campus.edu" />
 					</div>
 					<br />
 
@@ -121,9 +118,7 @@
 							id="regAdminPassword"
 							name="password"
 							class="search-input"
-							placeholder="••••••••••••"
-							required
-							minlength="8" />
+							placeholder="••••••••••••" />
 					</div>
 					<br />
 
@@ -136,8 +131,7 @@
 							id="regAdminPasskey"
 							name="registration_key"
 							class="search-input"
-							placeholder="Enter administrator registration key"
-							required />
+							placeholder="Enter administrator registration key" />
 					</div>
 					<br />
 
