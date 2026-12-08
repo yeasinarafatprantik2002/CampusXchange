@@ -74,3 +74,33 @@ function render_registration_result($status, $role, $errors = array())
         . ' registration</a></p></main></body></html>';
 }
 
+function render_login_validation_result($status, $errors = array())
+{
+    http_response_code($status);
+    header('Content-Type: text/html; charset=UTF-8');
+
+    $title = $status === 200 ? 'Login validation complete' : 'Login validation failed';
+    $message = $status === 200
+        ? 'The submitted fields passed validation. Account authentication is not configured.'
+        : 'Please review the following and submit the login form again.';
+    $list_items = '';
+
+    foreach ($errors as $error) {
+        $list_items .= '<li>' . htmlspecialchars($error, ENT_QUOTES, 'UTF-8') . '</li>';
+    }
+
+    echo '<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>'
+        . htmlspecialchars($title, ENT_QUOTES, 'UTF-8')
+        . '</title></head><body><main><h1>'
+        . htmlspecialchars($title, ENT_QUOTES, 'UTF-8')
+        . '</h1><p>'
+        . htmlspecialchars($message, ENT_QUOTES, 'UTF-8')
+        . '</p>';
+
+    if ($list_items !== '') {
+        echo '<ul>' . $list_items . '</ul>';
+    }
+
+    echo '<p><a href="../view/login.html">Back to login</a></p></main></body></html>';
+}
+

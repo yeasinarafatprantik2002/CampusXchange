@@ -34,22 +34,41 @@
       <p class="kpi-subtext">Use one account to access a buyer, seller, moderator, or admin portal.</p>
       <br>
 
-      <form id="universalLoginForm">
+      <form id="universalLoginForm" action="../controller/login.php" method="post">
         <div class="filter-group">
           <label for="loginEmail" class="filter-label">Campus Email</label>
-          <input type="text" id="loginEmail" class="input-control" placeholder="e.g. emma.watson@campus.edu">
+          <input
+            type="email"
+            id="loginEmail"
+            name="email"
+            class="input-control"
+            placeholder="e.g. emma.watson@campus.edu"
+            required>
         </div>
         <br>
 
         <div class="filter-group">
           <label for="loginPassword" class="filter-label">Password</label>
-          <input type="password" id="loginPassword" class="input-control" placeholder="Enter your password">
+          <input
+            type="password"
+            id="loginPassword"
+            name="password"
+            class="input-control"
+            placeholder="Enter your password"
+            required
+            minlength="8"
+            maxlength="128">
         </div>
         <br>
 
         <div class="filter-group">
           <label for="loginRole" class="filter-label">Login As</label>
-          <select id="loginRole" class="select-control">
+          <select
+            id="loginRole"
+            name="role"
+            class="select-control"
+            required>
+            <option value="" disabled selected>Select your category</option>
             <option value="buyer">Buyer</option>
             <option value="seller">Seller</option>
             <option value="moderator">Moderator</option>
@@ -67,6 +86,5 @@
     </section>
   </main>
 
-  <script src="../script/login.js"></script>
 </body>
 </html>
