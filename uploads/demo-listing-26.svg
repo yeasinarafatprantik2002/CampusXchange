@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Portable solid state drive illustration</title>
+  <rect width="640" height="420" rx="24" fill="#cffafe"/>
+  <rect x="205" y="87" width="230" height="252" rx="38" fill="#155e75"/>
+  <rect x="224" y="106" width="192" height="214" rx="26" fill="#0891b2"/>
+  <circle cx="320" cy="203" r="52" fill="#a5f3fc"/>
+  <path d="M300 204h40m-20-20v40" stroke="#0e7490" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="320" cy="286" r="8" fill="#ecfeff"/>
+  <text x="320" y="384" fill="#164e63" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Portable SSD</text>
+</svg>

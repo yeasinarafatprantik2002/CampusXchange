@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Scientific calculator illustration</title>
+  <rect width="640" height="420" rx="24" fill="#fef3c7"/>
+  <rect x="222" y="48" width="196" height="312" rx="22" fill="#713f12"/>
+  <rect x="244" y="75" width="152" height="64" rx="7" fill="#d9f99d"/>
+  <g fill="#fbbf24">
+    <rect x="246" y="160" width="34" height="34" rx="7"/><rect x="303" y="160" width="34" height="34" rx="7"/><rect x="360" y="160" width="34" height="34" rx="7"/>
+    <rect x="246" y="210" width="34" height="34" rx="7"/><rect x="303" y="210" width="34" height="34" rx="7"/><rect x="360" y="210" width="34" height="34" rx="7"/>
+    <rect x="246" y="260" width="34" height="34" rx="7"/><rect x="303" y="260" width="34" height="34" rx="7"/><rect x="360" y="260" width="34" height="34" rx="7"/>
+  </g>
+  <text x="320" y="397" fill="#713f12" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Scientific Calculator</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Commuter bike helmet illustration</title>
+  <rect width="640" height="420" rx="24" fill="#fef9c3"/>
+  <path d="M177 249a143 143 0 0 1 286 0v34H177z" fill="#eab308"/>
+  <path d="M212 224a108 108 0 0 1 216 0" fill="none" stroke="#facc15" stroke-width="24"/>
+  <path d="M202 267h236m-188-4 18 68m112-68-18 68" stroke="#854d0e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M184 292h272" stroke="#b45309" stroke-width="12" stroke-linecap="round"/>
+  <text x="320" y="383" fill="#713f12" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Commuter Helmet</text>
+</svg>

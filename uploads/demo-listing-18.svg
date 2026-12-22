@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Portable speaker illustration</title>
+  <rect width="640" height="420" rx="24" fill="#ffedd5"/>
+  <rect x="210" y="92" width="220" height="230" rx="38" fill="#9a3412"/>
+  <rect x="228" y="110" width="184" height="194" rx="28" fill="#fb923c"/>
+  <circle cx="320" cy="207" r="66" fill="#7c2d12"/>
+  <circle cx="320" cy="207" r="48" fill="#fed7aa"/>
+  <circle cx="320" cy="207" r="20" fill="#c2410c"/>
+  <text x="320" y="376" fill="#7c2d12" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Bluetooth Speaker</text>
+</svg>

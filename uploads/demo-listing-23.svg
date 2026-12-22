@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Graph paper notebooks illustration</title>
+  <rect width="640" height="420" rx="24" fill="#fef9c3"/>
+  <path d="M185 102h172v224H185z" fill="#dc2626"/>
+  <path d="M207 82h172v244H207z" fill="#fff7ed" stroke="#991b1b" stroke-width="5"/>
+  <path d="M233 82v244" stroke="#ef4444" stroke-width="7"/>
+  <g stroke="#bfdbfe" stroke-width="2"><path d="M248 130h112m-112 28h112m-112 28h112m-112 28h112m-112 28h112"/><path d="M270 110v155m28-155v155m28-155v155"/></g>
+  <text x="320" y="378" fill="#7f1d1d" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Graph Paper Notebooks</text>
+</svg>

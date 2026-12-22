@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Raspberry Pi development board illustration</title>
+  <rect width="640" height="420" rx="24" fill="#ccfbf1"/>
+  <rect x="178" y="104" width="284" height="208" rx="28" fill="#0f766e"/>
+  <rect x="260" y="156" width="120" height="104" rx="12" fill="#99f6e4"/>
+  <g fill="#134e4a"><rect x="198" y="132" width="42" height="20" rx="3"/><rect x="198" y="166" width="42" height="20" rx="3"/><rect x="398" y="132" width="42" height="20" rx="3"/><rect x="398" y="166" width="42" height="20" rx="3"/></g>
+  <circle cx="218" cy="252" r="12" fill="#f97316"/><circle cx="420" cy="252" r="12" fill="#f97316"/>
+  <text x="320" y="383" fill="#134e4a" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Raspberry Pi Board</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">iPad tablet illustration</title>
+  <rect width="640" height="420" rx="24" fill="#f3e8ff"/>
+  <rect x="224" y="55" width="192" height="300" rx="24" fill="#312e81"/>
+  <rect x="240" y="78" width="160" height="250" rx="8" fill="#ddd6fe"/>
+  <circle cx="320" cy="341" r="6" fill="#c4b5fd"/>
+  <path d="m272 215 34-48 38 32 28-42v107H268z" fill="#8b5cf6"/>
+  <text x="320" y="392" fill="#4c1d95" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">iPad 9th Generation</text>
+</svg>

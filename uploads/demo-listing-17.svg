@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Noise cancelling headphones illustration</title>
+  <rect width="640" height="420" rx="24" fill="#fce7f3"/>
+  <path d="M192 236v-36a128 128 0 0 1 256 0v36" fill="none" stroke="#9d174d" stroke-width="36" stroke-linecap="round"/>
+  <rect x="166" y="218" width="74" height="128" rx="30" fill="#db2777"/>
+  <rect x="400" y="218" width="74" height="128" rx="30" fill="#db2777"/>
+  <path d="M183 243h40v78h-40zm234 0h40v78h-40z" fill="#fbcfe8"/>
+  <text x="320" y="392" fill="#831843" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Wireless Headphones</text>
+</svg>

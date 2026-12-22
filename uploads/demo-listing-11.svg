@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">MacBook Air laptop illustration</title>
+  <rect width="640" height="420" rx="24" fill="#e8f4f7"/>
+  <rect x="174" y="96" width="292" height="190" rx="16" fill="#1e293b"/>
+  <rect x="190" y="112" width="260" height="154" rx="8" fill="#b9e8ef"/>
+  <path d="M132 300h376l-28 26H160z" fill="#0b7181"/>
+  <text x="320" y="370" fill="#173a4a" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="middle">MacBook Air M1</text>
+</svg>

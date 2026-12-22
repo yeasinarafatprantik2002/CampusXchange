@@ -1,6 +1,7 @@
 <?php
 
-require_once __DIR__ . '/../../common/registration_validation.php';
+require_once __DIR__ . '/../../lib/registration_validation.php';
+require_once __DIR__ . '/../model/AdminModel.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     render_registration_result(405, 'admin', array('Submit the administrator registration form to continue.'));
@@ -12,17 +13,48 @@ $email = registration_post_value('email');
 $password = isset($_POST['password']) && is_string($_POST['password']) ? $_POST['password'] : '';
 $registration_key = registration_post_value('registration_key');
 $errors = array();
+$fieldErrors = array();
 
-validate_common_registration($name, $email, $password, $errors);
+validate_common_registration($name, $email, $password, $errors, $fieldErrors);
 
-$expected_key = getenv('CAMPUS_ADMIN_REGISTRATION_KEY');
+$expected_key = "admin_registration_key";
 if (!is_string($expected_key) || $expected_key === '') {
-    $expected_key = 'admin_default_key';
+    add_registration_error($errors, $fieldErrors, 'registration_key', 'Administrator registration is not configured.');
+} elseif (!hash_equals($expected_key, $registration_key)) {
+    add_registration_error($errors, $fieldErrors, 'registration_key', 'The administrator registration key is invalid.');
 }
 
-if (!hash_equals($expected_key, $registration_key)) {
-    $errors[] = 'The administrator registration key is invalid.';
+if (count($errors) > 0) {
+    redirect_with_form_state(
+        'admin-register',
+        $fieldErrors,
+        array('full_name' => $name, 'email' => $email),
+        'admin/view/register.php'
+    );
 }
 
-render_registration_result(count($errors) === 0 ? 200 : 422, 'admin', $errors);
+try {
+    $model = new AdminModel();
+    $result = $model->register($name, $email, $password, array());
+
+    if (!$result['ok']) {
+        redirect_with_form_state(
+            'admin-register',
+            array('email' => $result['error']),
+            array('full_name' => $name, 'email' => $email),
+            'admin/view/register.php'
+        );
+    }
+} catch (PDOException $exception) {
+    error_log('Admin registration database error: ' . $exception->getCode());
+    redirect_with_form_state(
+        'admin-register',
+        array(),
+        array('full_name' => $name, 'email' => $email),
+        'admin/view/register.php',
+        'Registration is temporarily unavailable. Please try again later.'
+    );
+}
+
+render_registration_result(200, 'admin');
 

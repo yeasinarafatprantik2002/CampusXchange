@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Mechanical keyboard illustration</title>
+  <rect width="640" height="420" rx="24" fill="#e0e7ff"/>
+  <rect x="115" y="123" width="410" height="180" rx="24" fill="#312e81"/>
+  <g fill="#a5b4fc">
+    <rect x="143" y="150" width="42" height="32" rx="6"/><rect x="196" y="150" width="42" height="32" rx="6"/><rect x="249" y="150" width="42" height="32" rx="6"/><rect x="302" y="150" width="42" height="32" rx="6"/><rect x="355" y="150" width="42" height="32" rx="6"/><rect x="408" y="150" width="42" height="32" rx="6"/><rect x="461" y="150" width="42" height="32" rx="6"/>
+    <rect x="143" y="198" width="42" height="32" rx="6"/><rect x="196" y="198" width="42" height="32" rx="6"/><rect x="249" y="198" width="42" height="32" rx="6"/><rect x="302" y="198" width="42" height="32" rx="6"/><rect x="355" y="198" width="42" height="32" rx="6"/><rect x="408" y="198" width="42" height="32" rx="6"/><rect x="461" y="198" width="42" height="32" rx="6"/>
+    <rect x="196" y="246" width="248" height="30" rx="6"/>
+  </g>
+  <text x="320" y="363" fill="#312e81" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle">Mechanical Keyboard</text>
+</svg>

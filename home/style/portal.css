@@ -363,6 +363,38 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
+#marketFilterForm .filter-actions {
+  display: flex;
+  grid-column: 1 / -1;
+  gap: 8px;
+}
+
+#marketFilterForm.search-filter-panel {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+#marketFilterForm .filter-group {
+  min-width: 0;
+}
+
+#marketFilterForm .input-control,
+#marketFilterForm .select-control {
+  min-width: 0;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  #marketFilterForm.search-filter-panel {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  #marketFilterForm.search-filter-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .filter-group {
   display: flex;
   flex-direction: column;

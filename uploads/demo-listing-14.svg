@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Galaxy tablet illustration</title>
+  <rect width="640" height="420" rx="24" fill="#dcfce7"/>
+  <rect x="230" y="54" width="180" height="306" rx="18" fill="#14532d"/>
+  <rect x="244" y="72" width="152" height="270" rx="7" fill="#bbf7d0"/>
+  <path d="M260 264 298 202l27 34 31-70 26 98z" fill="#22c55e"/>
+  <circle cx="320" cy="351" r="4" fill="#86efac"/>
+  <text x="320" y="394" fill="#14532d" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">Galaxy Tab S8</text>
+</svg>
